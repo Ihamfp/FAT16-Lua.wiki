@@ -23,5 +23,3 @@ Return a name for a temporary file. Actually based on `os.clock()`.
 
 * `boolean;ok, [string:err] = fs:umount()`
 Un-mount a mounted partition. Return `true`, or `nil` and an error.
-
---TODO make a full documentation
